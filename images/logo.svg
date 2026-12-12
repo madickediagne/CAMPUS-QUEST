@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Logo CAMPUS QUEST">
+  <defs>
+    <linearGradient id="cqGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3563F6"/>
+      <stop offset="55%" stop-color="#8057E8"/>
+      <stop offset="100%" stop-color="#26C6DA"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="#101B36"/>
+  <rect x="6" y="6" width="52" height="52" rx="14" fill="none" stroke="url(#cqGrad)" stroke-width="3"/>
+  <!-- Toque universitaire stylisée + éclair de défi -->
+  <path d="M32 16L14 25L32 34L50 25L32 16Z" fill="url(#cqGrad)"/>
+  <path d="M21 30V39C21 43 26 46 32 46C38 46 43 43 43 39V30L32 35.5L21 30Z" fill="#FFFFFF" fill-opacity="0.92"/>
+  <circle cx="48" cy="36" r="3.5" fill="#26C6DA"/>
+</svg>
